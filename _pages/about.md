@@ -6,6 +6,7 @@ description: Mechatronics Engineering Student | Embedded Systems and IoT
 
 profile:
   align: right
+  image: prof_pic.jpg
 
 social: true
 news: false
