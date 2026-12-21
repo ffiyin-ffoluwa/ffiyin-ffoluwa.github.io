@@ -2,16 +2,16 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Esther Adenuga | Computational Linguist
-first_name: Esther
+title: Paul Adenuga | Mechatronics Engineering
+first_name: Paul
 last_name: Adenuga
-email: eadenuga004@stu.edu.ui.ng
-description: Esther Adenuga | NLP Researcher | Lanfrica Insights
+email: adenugafiyin@gmail.com
+description: Paul Adenuga | Mechatronics Engineering student at FUTA
 footer_text: Powered by Jekyll with al-folio theme.
 
 icon: ⚆
-url: "https://adeleyi.github.io"   # base hostname & protocol
-baseurl: ""                        # keep empty for user site (adeleyi.github.io)
+url: "https://ffiyin-ffoluwa.github.io"   # base hostname & protocol
+baseurl: ""
 last_updated: true
 impressum_path:
 
@@ -38,9 +38,9 @@ og_image:
 # Social integration
 # -----------------------------------------------------------------------------
 
-github_username: adeleyi
-twitter_username: theadeleyi
-linkedin_username: esther-adenuga-
+github_username: ffiyin-ffoluwa
+twitter_username:
+linkedin_username: fiyinfoluwa566
 #scholar_userid:
 #semantic_scholar_userid:
 orcid_id:
@@ -55,8 +55,8 @@ dblp_url:
 
 contact_note: >
 
-google_analytics: UA-XXXXXXXXX
-panelbear_analytics: XXXXXXXXX
+google_analytics:
+panelbear_analytics:
 
 # -----------------------------------------------------------------------------
 # Blog
@@ -134,7 +134,7 @@ github: [metadata]
 
 scholar:
   last_name: Adenuga
-  first_name: [Esther]
+  first_name: [Paul]
 
   style: apa
   locale: en
@@ -153,7 +153,7 @@ scholar:
 # Optional Features
 # -----------------------------------------------------------------------------
 
-enable_google_analytics:    true
+enable_google_analytics: false
 enable_panelbear_analytics: false
 enable_mansory:             true
 enable_math:                true
