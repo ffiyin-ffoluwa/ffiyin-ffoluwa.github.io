@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voltage Regulator PCB | Paul Adenuga</title>
+<meta name="description" content="An LM317 linear regulator board with a potentiometer to adjust the output voltage.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<script>
+(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}
+document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})();
+</script>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <strong><a href="../index.html">Paul Adenuga</a></strong>
+  <div><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../assets/cv/Paul_Adenuga_CV.pdf" target="_blank">CV</a><a href="../index.html#contact">Contact</a></div>
+  <span class="right"><a href="https://github.com/ffiyin-ffoluwa" target="_blank" rel="noopener">GitHub</a><button id="theme" type="button" aria-label="Toggle dark mode">Dark</button></span>
+</nav>
+<main class="page">
+<a class="more" href="../projects.html">&larr; All projects</a>
+<h1>Voltage Regulator PCB</h1>
+<ul class="tags"><li>PCB Design</li><li>KiCad</li></ul>
+<img class="shot" src="../assets/img/projects/voltage-regulator.svg" alt="Voltage Regulator PCB PCB layout">
+<h2>About</h2>
+<p class="lead">A two-layer board built around the LM317 adjustable linear regulator. It takes power from an on-board battery and delivers a regulated DC output at a two-pin connector.</p>
+<h2>How it works</h2>
+<ul class="list"><li>U1 (LM317) regulates the voltage.</li><li>R1 and the potentiometer RV1 set the output level.</li><li>C2 sits on the input and C1 on the output to steady the supply.</li><li>J1 is the output connector.</li></ul>
+<a class="btn dark" href="https://boardrepo.com/fiyinfoluwa/voltage-regulator" target="_blank" rel="noopener">View on BoardRepo &#8599;</a>
+</main>
+<footer>&copy; 2026 Paul Adenuga</footer>
+</div>
+<script src="../assets/site.js"></script>
+</body>
+</html>
