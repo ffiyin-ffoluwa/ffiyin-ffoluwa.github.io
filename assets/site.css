@@ -55,3 +55,7 @@ a.card{display:block}a.card:hover{border-color:var(--muted)}
 .card[hidden]{display:none}
 .shot{display:block;width:100%;max-width:640px;height:auto;margin:24px 0;border-radius:10px}
 .page h2{margin-top:24px}.page ul.list{padding-left:20px}.page .btn{margin-top:28px}
+
+.featured{grid-template-columns:repeat(2,1fr)}.featured .thumb{height:170px}
+img.thumb.photo-thumb{object-fit:cover}.shot.real{max-width:380px}
+@media(max-width:720px){.featured{grid-template-columns:1fr}}
