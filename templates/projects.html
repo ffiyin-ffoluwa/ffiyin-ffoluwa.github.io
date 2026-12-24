@@ -16,7 +16,7 @@ document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: da
 <div class="wrap">
 <nav>
   <strong><a href="index.html">Paul Adenuga</a></strong>
-  <div><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="assets/cv/Paul_Adenuga_CV.pdf" target="_blank">CV</a><a href="index.html#contact">Contact</a></div>
+  <div><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="{{cv}}" target="_blank">CV</a><a href="index.html#contact">Contact</a></div>
   <span class="right"><a href="https://github.com/ffiyin-ffoluwa" target="_blank" rel="noopener">GitHub</a><button id="theme" type="button" aria-label="Toggle dark mode">Dark</button></span>
 </nav>
 <main class="page">
@@ -24,10 +24,7 @@ document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: da
 <p class="lead">Things I've designed and built.</p>
 <div class="filters" role="group" aria-label="Filter projects"><button type="button" data-f="" aria-pressed="true">All</button><button type="button" data-f="PCB Design" aria-pressed="false">PCB Design</button><button type="button" data-f="Embedded Systems/IoT" aria-pressed="false">Embedded Systems/IoT</button><button type="button" data-f="Mechatronics" aria-pressed="false">Mechatronics</button><button type="button" data-f="Research" aria-pressed="false">Research</button></div>
 <div class="cards">
-<a class="card" href="projects/voltage-regulator.html" data-tags="PCB Design"><img class="thumb" src="assets/img/projects/voltage-regulator.svg" alt="Voltage Regulator PCB layout"><div><h3>Voltage Regulator PCB</h3><p>An LM317 linear regulator board with a potentiometer to adjust the output voltage.</p><p class="tools">PCB Design</p></div></a>
-<a class="card" href="projects/water-pump-control.html" data-tags="PCB Design|Mechatronics"><img class="thumb" src="assets/img/projects/water-pump-control.svg" alt="Automatic Water Pump Control layout"><div><h3>Automatic Water Pump Control</h3><p>A relay-based board that switches a water pump motor, with LED status indicators.</p><p class="tools">PCB Design &middot; Mechatronics</p></div></a>
-<a class="card" href="projects/environmental-monitor.html" data-tags="Embedded Systems/IoT"><img class="thumb photo-thumb" src="assets/img/projects/env-monitor-thumb.jpg" alt="Assembled sensor and OLED showing temperature and humidity"><div><h3>Environmental Monitor</h3><p>Temperature and humidity readings from a DHT sensor, shown on an OLED and streamed to a computer.</p><p class="tools">Embedded Systems/IoT</p></div></a>
-</div>
+{{cards}}</div>
 <p class="lead" id="empty" hidden>Nothing here yet.</p>
 <script>
 (function(){var bs=document.querySelectorAll('.filters button'),cs=document.querySelectorAll('.cards .card');

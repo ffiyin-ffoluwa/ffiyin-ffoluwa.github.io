@@ -1,0 +1,42 @@
+{
+  "title": "Automatic Water Pump Control",
+  "order": 2,
+  "featured": true,
+  "text": "A relay-based board that switches a water pump motor, with LED status indicators.",
+  "tools": "PCB Design · Mechatronics",
+  "image": "/assets/img/projects/water-pump-control.svg",
+  "image_alt": "Automatic Water Pump Control PCB layout",
+  "categories": [
+    "PCB Design",
+    "Mechatronics"
+  ],
+  "has_page": true,
+  "page_tags": [
+    "PCB Design",
+    "Mechatronics",
+    "KiCad"
+  ],
+  "main_image": "/assets/img/projects/water-pump-control.svg",
+  "main_image_alt": "Automatic Water Pump Control PCB layout",
+  "sections": [
+    {
+      "heading": "About",
+      "text": "A two-layer board that uses relays to switch a water pump motor, which is powered from its own battery, separate from the control circuit."
+    },
+    {
+      "heading": "How it works",
+      "bullets": [
+        "Three switches (SW1 to SW3) provide the control inputs.",
+        "LEDs show the state of the switches and the pump.",
+        "Relay K1 connects the pump motor to its battery; relay K2 is on the control side.",
+        "Diodes D5 to D7 sit in the switching path."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "View on BoardRepo",
+      "url": "https://boardrepo.com/fiyinfoluwa/automatic-water-pump-control"
+    }
+  ]
+}

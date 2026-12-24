@@ -1,0 +1,43 @@
+{
+  "title": "Environmental Monitor",
+  "order": 3,
+  "featured": true,
+  "text": "Temperature and humidity readings from a DHT sensor, shown on an OLED and streamed to a computer.",
+  "tools": "C/C++ · Python · Serial",
+  "image": "/assets/img/projects/env-monitor-thumb.jpg",
+  "image_alt": "Assembled sensor and OLED showing temperature and humidity",
+  "categories": [
+    "Embedded Systems/IoT"
+  ],
+  "has_page": true,
+  "photo_thumb": true,
+  "page_tags": [
+    "Embedded Systems/IoT",
+    "Arduino",
+    "C/C++",
+    "Python"
+  ],
+  "main_image": "/assets/img/projects/env-monitor.jpg",
+  "main_image_alt": "Assembled sensor and OLED showing temperature 25.80 and humidity 52.00",
+  "small_image": true,
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "A temperature and humidity monitoring system that shows live readings on an OLED screen and streams them to a computer."
+    },
+    {
+      "heading": "Hardware",
+      "bullets": [
+        "Arduino",
+        "DHT temperature and humidity sensor",
+        "OLED display"
+      ]
+    },
+    {
+      "heading": "Simulation",
+      "text": "A Wokwi simulation of the temperature readout on an OLED, using an analog sensor in place of the DHT.",
+      "image": "/assets/img/projects/env-monitor-sim.png",
+      "image_alt": "Wokwi simulation with an Arduino Uno, analog sensor and OLED"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}} | Paul Adenuga</title>
+<meta name="description" content="{{description}}">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<script>
+(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}
+document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})();
+</script>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <strong><a href="../index.html">Paul Adenuga</a></strong>
+  <div><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../{{cv}}" target="_blank">CV</a><a href="../index.html#contact">Contact</a></div>
+  <span class="right"><a href="https://github.com/ffiyin-ffoluwa" target="_blank" rel="noopener">GitHub</a><button id="theme" type="button" aria-label="Toggle dark mode">Dark</button></span>
+</nav>
+<main class="page">
+<a class="more" href="../projects.html">&larr; All projects</a>
+{{main}}
+</main>
+<footer>&copy; 2026 Paul Adenuga</footer>
+</div>
+<script src="../assets/site.js"></script>
+</body>
+</html>

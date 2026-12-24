@@ -1,0 +1,21 @@
+{
+  "headline_1": "Hey, I'm Paul.",
+  "headline_2": "I'm into smart hardware.",
+  "intro": "Mechatronics Engineering student focused on embedded systems, IoT and hardware development.",
+  "about": "I'm a Mechatronics Engineering student at the Federal University of Technology, Akure (FUTA). I work across electronics, PCB design, and automation, building practical hardware to solve everyday problems.",
+  "contact_heading": "Let's build something useful.",
+  "photo": "/assets/img/avatar.jpg",
+  "interests": [
+    {
+      "label": "Graphic Design",
+      "url": "https://fiyinfoluwa61.pixieset.com/designsaaa/"
+    },
+    {
+      "label": "Chess",
+      "url": "https://www.chess.com/member/dharmielaex"
+    }
+  ],
+  "email": "adenugafiyin@gmail.com",
+  "linkedin": "https://linkedin.com/in/fiyinfoluwa566",
+  "cv": "/assets/cv/Paul_Adenuga_CV.pdf"
+}

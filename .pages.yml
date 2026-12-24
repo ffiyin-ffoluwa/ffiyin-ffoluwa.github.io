@@ -1,0 +1,88 @@
+media:
+  - name: images
+    label: Pictures
+    input: assets/img
+    output: /assets/img
+    categories: [image]
+    rename: safe
+  - name: cv
+    label: CV
+    input: assets/cv
+    output: /assets/cv
+    extensions: [pdf]
+    rename: safe
+
+content:
+  - name: profile
+    label: Profile
+    type: file
+    path: content/profile.json
+    format: json
+    fields:
+      - { name: headline_1, label: Headline line 1, type: string, required: true }
+      - { name: headline_2, label: Headline line 2, type: string, required: true }
+      - { name: intro, label: Intro under headline, type: text }
+      - { name: about, label: Short profile, type: text }
+      - { name: contact_heading, label: Contact heading, type: string }
+      - { name: photo, label: Profile photo, type: image, required: true, options: { media: images } }
+      - { name: cv, label: CV (PDF), type: file, required: true, options: { media: cv } }
+      - { name: email, label: Email, type: string, required: true }
+      - { name: linkedin, label: LinkedIn link, type: string, required: true }
+      - name: interests
+        label: Interests
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Name, type: string, required: true }
+          - { name: url, label: Link, type: string, required: true }
+
+  - name: projects
+    label: Projects
+    type: collection
+    path: content/projects
+    format: json
+    filename: "{primary}.json"
+    view:
+      primary: title
+      fields: [title, order, featured]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: order, label: "Position (1 shows first)", type: number }
+      - { name: featured, label: Show on home page, type: boolean }
+      - { name: text, label: Card description, type: text, required: true }
+      - { name: home_text, label: "Home page description (optional)", type: text }
+      - { name: tools, label: "Home page tools line", type: string }
+      - name: categories
+        label: "Filters on Projects page"
+        description: A project with no filter is left off the Projects page.
+        type: select
+        options:
+          multiple: true
+          values: [PCB Design, Embedded Systems/IoT, Mechatronics, Research]
+      - { name: image, label: Card picture, type: image, options: { media: images } }
+      - { name: image_alt, label: "Card picture description", type: string }
+      - { name: photo_thumb, label: "Card picture is a photo (fill the card)", type: boolean }
+      - { name: icon, label: "Icon code (used if no picture)", type: text, hidden: true }
+      - { name: has_page, label: Give this project its own page, type: boolean }
+      - { name: page_tags, label: Page tags, type: string, list: true }
+      - { name: main_image, label: Page main picture, type: image, options: { media: images } }
+      - { name: main_image_alt, label: "Main picture description", type: string }
+      - { name: small_image, label: "Show main picture smaller", type: boolean }
+      - name: sections
+        label: Page sections
+        description: "For example: Overview, Hardware, Circuit diagram, Demo, Challenges."
+        type: object
+        list: true
+        fields:
+          - { name: heading, label: Heading, type: string, required: true }
+          - { name: text, label: Paragraph, type: text }
+          - { name: bullets, label: Bullet points, type: string, list: true }
+          - { name: image, label: Picture, type: image, options: { media: images } }
+          - { name: image_alt, label: Picture description, type: string }
+      - name: links
+        label: "Buttons (code, demo video, BoardRepo)"
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Button text, type: string, required: true }
+          - { name: url, label: Link, type: string, required: true }
