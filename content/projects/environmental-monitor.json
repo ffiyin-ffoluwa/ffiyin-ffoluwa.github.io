@@ -23,7 +23,7 @@
   "sections": [
     {
       "heading": "Overview",
-      "text": "A temperature and humidity monitoring system that shows live readings on an OLED screen and streams them to a computer."
+      "text": "Environmental monitoring system that measures real-time temperature and relative humidity using a DHT sensor. The readings are displayed on an OLED screen and transmitted to a computer via serial communication for real-time monitoring, data acquisition, and further processing."
     },
     {
       "heading": "Hardware",
