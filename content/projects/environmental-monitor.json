@@ -2,7 +2,7 @@
   "title": "Environmental Monitor",
   "order": 3,
   "featured": true,
-  "text": "Environmental monitoring system that measures real-time temperature and relative humidity using a DHT sensor. The readings are displayed on an OLED screen and transmitted to a computer via serial communication for real-time monitoring, data acquisition, and further processing.",
+  "text": "A temperature and humidity monitoring system that shows live readings on an OLED screen and streams them to a computer.",
   "home_text": "A temperature and humidity monitoring system that shows live readings on an OLED screen and streams them to a computer.",
   "tools": "C/C++ · Python · Embedded Sytem",
   "categories": [
@@ -36,8 +36,18 @@
     {
       "heading": "Simulation",
       "text": "A Wokwi simulation of the temperature readout on an OLED, using an analog sensor in place of the DHT.",
-      "image": "/assets/img/projects/env-monitor-sim.png",
+      "image": "/assets/img/picture2.png",
       "image_alt": "Wokwi simulation with an Arduino Uno, analog sensor and OLED"
+    },
+    {
+      "heading": "Arduino Code",
+      "image": "/assets/img/picture1.png"
+    }
+  ],
+  "links": [
+    {
+      "label": "Code",
+      "url": "https://github.com/ffiyin-ffoluwa/git_learning/tree/main/vir_two"
     }
   ]
 }
