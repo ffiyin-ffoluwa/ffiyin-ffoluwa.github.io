@@ -74,7 +74,7 @@ content:
       - { name: main_image, label: Page main picture, type: image, options: { media: images } }
       - { name: main_image_alt, label: "Main picture description", type: string }
       - { name: small_image, label: "Show main picture smaller", type: boolean }
-      - { name: video, label: "Demo video (short clip)", description: "MP4 works best. Keep it under 4 MB; for longer videos use the YouTube link below.", type: file, options: { media: videos } }
+      - { name: video, label: "Demo video (short clip)", description: "MP4 works best. If an upload fails, use a smaller clip or the YouTube link below.", type: file, options: { media: videos } }
       - { name: video_link, label: "Or YouTube link", type: string }
       - name: sections
         label: Page sections
