@@ -2,19 +2,19 @@
   "title": "Environmental Monitor",
   "order": 3,
   "featured": true,
-  "text": "Temperature and humidity readings from a DHT sensor, shown on an OLED and streamed to a computer.",
-  "tools": "C/C++ · Python · Serial",
-  "image": "/assets/img/projects/env-monitor-thumb.jpg",
-  "image_alt": "Assembled sensor and OLED showing temperature and humidity",
+  "text": "Environmental monitoring system that measures real-time temperature and relative humidity using a DHT sensor. The readings are displayed on an OLED screen and transmitted to a computer via serial communication for real-time monitoring, data acquisition, and further processing.",
+  "home_text": "A temperature and humidity monitoring system that shows live readings on an OLED screen and streams them to a computer.",
+  "tools": "C/C++ · Python · Embedded Sytem",
   "categories": [
     "Embedded Systems/IoT"
   ],
-  "has_page": true,
+  "image": "/assets/img/projects/env-monitor-thumb.jpg",
+  "image_alt": "Assembled sensor and OLED showing temperature and humidity",
   "photo_thumb": true,
+  "has_page": true,
   "page_tags": [
     "Embedded Systems/IoT",
     "Arduino",
-    "C/C++",
     "Python"
   ],
   "main_image": "/assets/img/projects/env-monitor.jpg",
