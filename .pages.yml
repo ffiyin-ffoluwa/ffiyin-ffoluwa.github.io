@@ -11,6 +11,12 @@ media:
     output: /assets/cv
     extensions: [pdf]
     rename: safe
+  - name: videos
+    label: Videos
+    input: assets/video
+    output: /assets/video
+    extensions: [mp4, webm, mov]
+    rename: safe
 
 content:
   - name: profile
@@ -68,6 +74,8 @@ content:
       - { name: main_image, label: Page main picture, type: image, options: { media: images } }
       - { name: main_image_alt, label: "Main picture description", type: string }
       - { name: small_image, label: "Show main picture smaller", type: boolean }
+      - { name: video, label: "Demo video (short clip)", description: "MP4 works best. Keep it under 4 MB; for longer videos use the YouTube link below.", type: file, options: { media: videos } }
+      - { name: video_link, label: "Or YouTube link", type: string }
       - name: sections
         label: Page sections
         description: "For example: Overview, Hardware, Circuit diagram, Demo, Challenges."

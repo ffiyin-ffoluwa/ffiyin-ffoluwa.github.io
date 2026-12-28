@@ -57,6 +57,15 @@ def page(p):
             out.append('<ul class="list">' + ''.join(f'<li>{e(b)}</li>' for b in bullets) + '</ul>')
         if s.get('image'):
             out.append(image(s['image'], s.get('image_alt') or s.get('heading')))
+    youtube = re.match(r'https://(?:www\.|m\.)?(?:youtube\.com/(?:watch\?v=|shorts/)|youtu\.be/)([\w-]{11})',
+                       p.get('video_link') or '')
+    if p.get('video') or youtube:
+        out.append('<h2>Demo video</h2>')
+    if p.get('video'):
+        out.append(f'<video class="shot" src="../{e(path(p["video"]))}" controls playsinline preload="metadata"></video>')
+    if youtube:
+        out.append(f'<iframe class="shot yt" src="https://www.youtube-nocookie.com/embed/{youtube[1]}" '
+                   f'title="{e(p["title"])} demo video" allowfullscreen></iframe>')
     for item in p.get('links') or []:
         out.append(f'<a class="btn dark" href="{link(item.get("url"))}" target="_blank" rel="noopener">'
                    f'{e(item.get("label") or "Open")}{ARROW}</a>')
@@ -83,6 +92,8 @@ def main():
     (OUT / 'projects').mkdir(parents=True)
     shutil.copytree('assets/img', OUT / 'assets/img')
     shutil.copytree('assets/cv', OUT / 'assets/cv')
+    if Path('assets/video').is_dir():
+        shutil.copytree('assets/video', OUT / 'assets/video')
     for name in ('site.css', 'site.js'):
         shutil.copy(Path('assets', name), OUT / 'assets' / name)
 

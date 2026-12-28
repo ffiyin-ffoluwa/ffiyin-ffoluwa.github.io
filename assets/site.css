@@ -59,3 +59,4 @@ a.card{display:block}a.card:hover{border-color:var(--muted)}
 .featured{grid-template-columns:repeat(2,1fr)}.featured .thumb{height:170px}
 img.thumb.photo-thumb{object-fit:cover}.shot.real{max-width:380px}
 @media(max-width:720px){.featured{grid-template-columns:1fr}}
+video.shot{max-height:70vh}.shot.yt{aspect-ratio:16/9;border:0}
