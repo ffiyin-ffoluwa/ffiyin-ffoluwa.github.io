@@ -66,6 +66,11 @@ def page(p):
     if youtube:
         out.append(f'<iframe class="shot yt" src="https://www.youtube-nocookie.com/embed/{youtube[1]}" '
                    f'title="{e(p["title"])} demo video" allowfullscreen></iframe>')
+    files = [f for f in p.get('files') or [] if f.get('file')]
+    if files:
+        out.append('<h2>Documents and files</h2><ul class="list">' + ''.join(
+            f'<li><a href="../{e(path(f["file"]))}" download>{e(f.get("label") or "Download")} &#8595;</a></li>'
+            for f in files) + '</ul>')
     for item in p.get('links') or []:
         out.append(f'<a class="btn dark" href="{link(item.get("url"))}" target="_blank" rel="noopener">'
                    f'{e(item.get("label") or "Open")}{ARROW}</a>')
@@ -94,6 +99,8 @@ def main():
     shutil.copytree('assets/cv', OUT / 'assets/cv')
     if Path('assets/video').is_dir():
         shutil.copytree('assets/video', OUT / 'assets/video')
+    if Path('assets/files').is_dir():
+        shutil.copytree('assets/files', OUT / 'assets/files')
     for name in ('site.css', 'site.js'):
         shutil.copy(Path('assets', name), OUT / 'assets' / name)
 

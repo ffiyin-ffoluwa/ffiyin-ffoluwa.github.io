@@ -17,6 +17,12 @@ media:
     output: /assets/video
     extensions: [mp4, webm, mov]
     rename: safe
+  - name: documents
+    label: Documents and files
+    input: assets/files
+    output: /assets/files
+    extensions: [pdf, doc, docx, ppt, pptx, xls, xlsx, csv, txt, zip, ino]
+    rename: safe
 
 content:
   - name: profile
@@ -76,6 +82,14 @@ content:
       - { name: small_image, label: "Show main picture smaller", type: boolean }
       - { name: video, label: "Demo video (short clip)", description: "MP4 works best. If an upload fails, use a smaller clip or the YouTube link below.", type: file, options: { media: videos } }
       - { name: video_link, label: "Or YouTube link", type: string }
+      - name: files
+        label: Documents and files
+        description: Reports, datasheets, code or design files that visitors can download.
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Name shown on the page, type: string, required: true }
+          - { name: file, label: File, type: file, required: true, options: { media: documents } }
       - name: sections
         label: Page sections
         description: "For example: Overview, Hardware, Circuit diagram, Demo, Challenges."
