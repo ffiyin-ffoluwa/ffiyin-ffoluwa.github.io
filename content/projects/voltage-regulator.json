@@ -1,22 +1,24 @@
 {
   "title": "Voltage Regulator PCB",
-  "order": 1,
+  "order": 3,
   "featured": true,
   "text": "An LM317 linear regulator board with a potentiometer to adjust the output voltage.",
+  "home_text": "A board that turns an input voltage into a stable, adjustable DC output for powering electronic circuits.",
   "tools": "KiCad · PCB Design",
-  "image": "/assets/img/projects/voltage-regulator.svg",
-  "image_alt": "Voltage Regulator PCB layout",
   "categories": [
     "PCB Design"
   ],
+  "image": "/assets/img/projects/voltage-regulator.svg",
+  "image_alt": "Voltage Regulator PCB layout",
+  "photo_thumb": false,
   "has_page": true,
-  "home_text": "A board that turns an input voltage into a stable, adjustable DC output for powering electronic circuits.",
   "page_tags": [
     "PCB Design",
     "KiCad"
   ],
   "main_image": "/assets/img/projects/voltage-regulator.svg",
   "main_image_alt": "Voltage Regulator PCB PCB layout",
+  "small_image": false,
   "sections": [
     {
       "heading": "About",
