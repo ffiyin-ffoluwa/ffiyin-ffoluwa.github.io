@@ -1,6 +1,6 @@
 {
   "title": "Environmental Monitor",
-  "order": 3,
+  "order": 2,
   "featured": true,
   "text": "A temperature and humidity monitoring system that shows live readings on an OLED screen and streams them to a computer.",
   "home_text": "A temperature and humidity monitoring system that shows live readings on an OLED screen and streams them to a computer.",
@@ -20,6 +20,7 @@
   "main_image": "/assets/img/projects/env-monitor.jpg",
   "main_image_alt": "Assembled sensor and OLED showing temperature 25.80 and humidity 52.00",
   "small_image": true,
+  "video": "/assets/video/vid-20260917-122949.mp4",
   "sections": [
     {
       "heading": "Overview",
@@ -49,6 +50,5 @@
       "label": "Code",
       "url": "https://github.com/ffiyin-ffoluwa/git_learning/tree/main/vir_two"
     }
-  ],
-  "video": "/assets/video/vid-20260917-122949.mp4"
+  ]
 }
