@@ -4,20 +4,22 @@
   "featured": true,
   "text": "A relay-based board that switches a water pump motor, with LED status indicators.",
   "tools": "PCB Design · Mechatronics",
-  "image": "/assets/img/projects/water-pump-control.svg",
-  "image_alt": "Automatic Water Pump Control PCB layout",
   "categories": [
     "PCB Design",
     "Mechatronics"
   ],
+  "image": "/assets/img/file-0000000033949210beca027745136379.png",
+  "image_alt": "Automatic Water Pump Control PCB layout",
+  "photo_thumb": true,
   "has_page": true,
   "page_tags": [
     "PCB Design",
     "Mechatronics",
     "KiCad"
   ],
-  "main_image": "/assets/img/projects/water-pump-control.svg",
+  "main_image": "/assets/img/file-0000000033949210beca027745136379-1.png",
   "main_image_alt": "Automatic Water Pump Control PCB layout",
+  "small_image": true,
   "sections": [
     {
       "heading": "About",
