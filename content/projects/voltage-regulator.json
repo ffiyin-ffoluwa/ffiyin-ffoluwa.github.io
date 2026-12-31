@@ -8,17 +8,16 @@
   "categories": [
     "PCB Design"
   ],
-  "image": "/assets/img/projects/voltage-regulator.svg",
+  "image": "/assets/img/file-000000006058924693aa21fd3c7e8055.png",
   "image_alt": "Voltage Regulator PCB layout",
-  "photo_thumb": false,
+  "photo_thumb": true,
   "has_page": true,
   "page_tags": [
     "PCB Design",
     "KiCad"
   ],
-  "main_image": "/assets/img/projects/voltage-regulator.svg",
   "main_image_alt": "Voltage Regulator PCB PCB layout",
-  "small_image": false,
+  "small_image": true,
   "sections": [
     {
       "heading": "About",
