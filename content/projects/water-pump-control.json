@@ -1,6 +1,6 @@
 {
   "title": "Automatic Water Pump Control",
-  "order": 2,
+  "order": 1,
   "featured": true,
   "text": "A relay-based board that switches a water pump motor, with LED status indicators.",
   "tools": "PCB Design · Mechatronics",
