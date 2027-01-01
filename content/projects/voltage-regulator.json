@@ -1,5 +1,5 @@
 {
-  "title": "Voltage Regulator PCB",
+  "title": "Volatge Buck Converter",
   "order": 3,
   "featured": true,
   "text": "An LM317 linear regulator board with a potentiometer to adjust the output voltage.",
