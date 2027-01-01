@@ -4,7 +4,7 @@
   "featured": true,
   "text": "A temperature and humidity monitoring system that shows live readings on an OLED screen and streams them to a computer.",
   "home_text": "A temperature and humidity monitoring system that shows live readings on an OLED screen and streams them to a computer.",
-  "tools": "C/C++ · Python · Embedded Sytem",
+  "tools": "C/C++ · Python · Hardware",
   "categories": [
     "Embedded Systems/IoT"
   ],
