@@ -3,9 +3,10 @@
   "order": 4,
   "featured": true,
   "text": "Led a group study into why traffic lights fail at urban intersections and compiled the research paper.",
-  "tools": "Technical Research · Team Lead · Problem Solving",
+  "tools": "Technical Research · Problem Solving",
   "categories": [
-    "Research"
+    "Research",
+    "Mechatronics"
   ],
   "image": "/assets/img/watermarked-img-6813451324286456260.webp",
   "photo_thumb": true,
