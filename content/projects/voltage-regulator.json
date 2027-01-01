@@ -1,12 +1,13 @@
 {
-  "title": "Volatge Buck Converter",
+  "title": "Voltage Buck Converter",
   "order": 3,
   "featured": true,
   "text": "An LM317 linear regulator board with a potentiometer to adjust the output voltage.",
   "home_text": "A board that turns an input voltage into a stable, adjustable DC output for powering electronic circuits.",
   "tools": "KiCad · PCB Design",
   "categories": [
-    "PCB Design"
+    "PCB Design",
+    "Embedded Systems/IoT"
   ],
   "image": "/assets/img/file-000000006058924693aa21fd3c7e8055.png",
   "image_alt": "Voltage Regulator PCB layout",
